@@ -1,0 +1,6 @@
+{
+  "name": "LocalBox – Offline PDF, Image & Dev Studio",
+  "description": "Free, open-source, 100% browser-local utilities for PDF merging and splitting, batch image compression and EXIF stripping, JSON/CSV/YAML conversion, ATS resume PDF export, and QR/hash developer tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

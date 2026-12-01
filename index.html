@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LocalBox – Free Offline PDF, Image, JSON &amp; Resume Tools</title>
+    <meta
+      name="description"
+      content="Merge PDFs, compress images, strip EXIF data, convert JSON/CSV/YAML, and export ATS resumes 100% locally in your browser. Zero uploads, zero signup."
+    />
+    <meta
+      name="keywords"
+      content="merge pdf without upload, offline pdf splitter, compress image in browser, strip exif metadata, json to csv converter, json to yaml, free ats resume builder no signup, qr code svg generator, sha256 file checksum, open source browser utilities"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LocalBox" />
+    <meta property="og:title" content="LocalBox – Free Offline PDF, Image, JSON &amp; Resume Tools" />
+    <meta
+      property="og:description"
+      content="Merge PDFs, compress images, strip EXIF data, convert JSON/CSV/YAML, and export ATS resumes 100% locally in your browser. Zero uploads, zero signup."
+    />
+    <meta property="og:image" content="/src/assets/images/localbox_og_banner_1796149451411.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta property="og:image:alt" content="LocalBox privacy-first offline browser utilities visual" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LocalBox – Free Offline PDF, Image, JSON &amp; Resume Tools" />
+    <meta
+      name="twitter:description"
+      content="Merge PDFs, compress images, strip EXIF data, convert JSON/CSV/YAML, and export ATS resumes 100% locally in your browser. Zero uploads, zero signup."
+    />
+    <meta name="twitter:image" content="/src/assets/images/localbox_og_banner_1796149451411.jpg" />
+
+    <!-- Static Favicon & Apple Touch Icon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <!-- Fonts: Plus Jakarta Sans (Display), DM Sans (Body), JetBrains Mono (Code & Tabular Data) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data: SoftwareApplication + HowTo + FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "LocalBox",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript and HTML5",
+        "softwareVersion": "1.0",
+        "isAccessibleForFree": true,
+        "description": "Privacy-first, open-source browser studio for PDF merge/split, batch image compression and EXIF stripping, JSON/CSV/YAML conversion, ATS resume PDF generation, and cryptographic hash/QR tools.",
+        "screenshot": "/src/assets/images/localbox_og_banner_1796149451411.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Merge, split, rotate, and convert images to PDF locally without server uploads",
+          "Compress PNG, JPG, and WebP images and strip EXIF metadata in browser",
+          "Format, validate, and convert JSON, CSV, and YAML datasets",
+          "Generate ATS-friendly text-selectable PDF resumes with zero watermarks",
+          "Create vector SVG and PNG QR codes and compute SHA-256/SHA-512 hashes"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to process PDFs, images, and JSON locally without uploading files",
+        "description": "Use LocalBox inside any modern web browser to process sensitive documents locally with zero server transfers.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Select a browser studio",
+            "text": "Choose PDF Studio, Image Lab, Data Studio, ATS Resume Builder, or QR and Crypto tools from the workspace navigation."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Drop files or paste text locally",
+            "text": "Drag and drop files directly into the browser window. All parsing and rendering happens locally in client memory."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Export instantly with zero watermarks",
+            "text": "Download merged PDFs, ZIP image archives, converted datasets, or ATS resumes immediately with no signup wall."
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are my PDFs and images uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. LocalBox processes all PDFs, images, JSON datasets, and resumes 100% locally inside your browser using JavaScript, Canvas, and Web Crypto APIs. Zero files leave your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the ATS Resume Builder add watermarks or require an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. You can build and download clean, text-selectable, ATS-parseable PDF resumes instantly with zero signup and zero watermarks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Image Lab strip hidden EXIF camera and GPS location data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Re-encoding images through HTML5 Canvas automatically removes embedded EXIF metadata, camera serials, timestamps, and GPS coordinates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I convert JSON to CSV or YAML offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Data Studio parses, validates, formats, minifies, sorts keys, and converts between JSON, CSV, and YAML directly in the browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is LocalBox free and open source for self-hosting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. LocalBox is MIT-licensed and compiles to static files that can be hosted free on GitHub Pages, Vercel, Netlify, or Cloudflare Pages."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-blue-600/15 selection:text-blue-700 dark:selection:text-blue-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -2,13 +2,13 @@
   "name": "LocalBox – Offline PDF, Image & Dev Studio",
   "short_name": "LocalBox",
   "description": "Free, open-source, 100% browser-local utilities for PDF merge/split, image compression & EXIF stripping, JSON/CSV/YAML conversion, ATS resume PDF export, and QR/hash dev tools.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#2563eb",
   "icons": [
     {
-      "src": "/favicon.svg",
+      "src": "./favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"

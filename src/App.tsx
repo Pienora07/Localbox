@@ -437,7 +437,7 @@ export default function App() {
                 <div className="overflow-hidden rounded-xl border border-slate-200 bg-slate-900 lg:col-span-5 dark:border-slate-800">
                   {!bannerImgFailed ? (
                     <img
-                      src="/src/assets/images/localbox_og_banner_1796149451411.jpg"
+                      src="./src/assets/images/localbox_og_banner_1796149451411.jpg"
                       alt="LocalBox browser-local processing architecture"
                       referrerPolicy="no-referrer"
                       onError={() => setBannerImgFailed(true)}
